@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>PM · AI PM · TPM Interview Framework Map</title>
+<style>
+:root{--ink:#14232f;--muted:#5b6670;--blue:#bfe1ec;--pink:#d6156c;--orange:#b5520e;--bg:#fbf8f0;--line:#1f2d38}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"SF Pro Text",-apple-system,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);width:1492px}
+header{background:var(--blue);padding:34px 40px 26px}
+header h1{font-size:44px;font-weight:800;letter-spacing:-.5px}
+header p{color:var(--muted);font-size:16px;margin-top:8px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:28px 40px}
+.card{background:#fff;border:1px solid #e3ded2;border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column}
+.full{grid-column:1/-1}
+.sec{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin-top:8px}
+.sec h3{font-size:26px;font-weight:800}
+.sec span{color:var(--muted);font-size:14px}
+.sec:after{content:"";flex:1;height:2px;background:var(--line);opacity:.15}
+h2{font-size:22px;font-weight:700;margin-bottom:6px}
+.lede{color:var(--orange);font-weight:600;font-size:13.5px;line-height:1.4;margin-bottom:16px}
+.cap{color:var(--muted);font-size:12px;margin-top:auto;padding-top:14px;line-height:1.4}
+.row{display:flex;align-items:stretch}
+.row+.row{margin-top:10px}
+.b{flex:1;border:1.5px solid var(--line);border-radius:6px;padding:9px 6px;text-align:center;font-size:12px;font-weight:700;line-height:1.25;display:flex;flex-direction:column;justify-content:center;background:#fff}
+.b small{display:block;font-weight:400;color:var(--muted);font-size:10.5px;margin-top:3px;line-height:1.3}
+.b.t{background:var(--blue);border-color:var(--blue)}
+.b.p{background:var(--pink);border-color:var(--pink);color:#fff}
+.b.p small{color:#fde3ee}
+.b.d{border-style:dashed}
+.ar{width:20px;flex:0 0 20px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.x{width:26px;flex:0 0 26px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px}
+.tm{display:flex;font-size:11px;color:var(--muted);text-align:center;margin-top:4px}
+.tm div{flex:1}.tm i{width:20px;flex:0 0 20px}
+.sub{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.45}
+.lbl{font-size:12px;font-weight:700;margin:14px 0 6px}
+table{width:100%;border-collapse:separate;border-spacing:0 5px;font-size:12px}
+th{text-align:left;font-size:12px;padding:0 8px}
+td{padding:7px 8px;border:1.5px solid var(--line);border-left:none;border-right:none;vertical-align:middle;line-height:1.3}
+td:first-child{border-left:1.5px solid var(--line);border-radius:6px 0 0 6px;font-weight:700}
+td:last-child{border-right:1.5px solid var(--line);border-radius:0 6px 6px 0}
+td.hl{background:var(--blue);font-weight:600}
+td.c{text-align:center;font-weight:700;font-size:18px;padding:3px 8px}
+.on{color:var(--pink)}.mid{color:var(--ink)}.off{color:#b9c0c6;font-weight:400}
+ul{padding-left:18px;font-size:13px;line-height:1.5}
+ul li{margin-bottom:4px}
+.tag{display:inline-block;background:var(--pink);color:#fff;border-radius:4px;padding:1px 6px;font-size:10.5px;font-weight:700;margin-right:4px}
+.tag.g{background:var(--blue);color:var(--ink)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{padding:4px 40px 30px;color:var(--muted);font-size:11.5px;line-height:1.6}
+footer b{color:var(--ink)}
+</style></head><body>
+<header>
+<h1>PM · AI PM · TPM Interview Framework Map</h1>
+<p>Built from 9 prep sites, 4 IGotAnOffer guides and the open-source AI PM Toolkit · question type → framework → how to run it · pink marks the step that matters most.</p>
+</header>
+<main>
+
+<section class="card full">
+<h2>0. The loop, and which question types each track gets</h2>
+<div class="lede">Every company runs roughly the same funnel. What differs is the number of loop rounds and which question types they weight.</div>
+<div class="row">
+<div class="b">Resume screen<small>~90% cut here</small></div><div class="ar">→</div>
+<div class="b">Recruiter call<small>"why us", tell me about yourself</small></div><div class="ar">→</div>
+<div class="b d">Take-home / writing<small>Amazon · Stripe · Apple · DoorDash</small></div><div class="ar">→</div>
+<div class="b t">Phone screen<small>45–60 min · product sense + analytics</small></div><div class="ar">→</div>
+<div class="b p">Full loop<small>4–6 rounds × 45–60 min</small></div><div class="ar">→</div>
+<div class="b">Hiring committee<small>+ team match</small></div>
+</div>
+<div class="lbl" style="margin-top:18px">Question type × track (● core · ◐ sometimes · ○ rare)</div>
+<table>
+<tr><th>Question type</th><th style="text-align:center">PM</th><th style="text-align:center">AI PM</th><th style="text-align:center">TPM</th><th>Go-to framework</th><th>Card</th></tr>
+<tr><td>Product sense / design</td><td class="c on">●</td><td class="c on">●</td><td class="c mid">◐</td><td class="hl">5 dimensions · BUS · CIRCLES</td><td>2</td></tr>
+<tr><td>Analytical / metrics</td><td class="c on">●</td><td class="c on">●</td><td class="c mid">◐</td><td class="hl">Definition vs change · north star + guardrails · hypothesis tree</td><td>3</td></tr>
+<tr><td>Prioritization / trade-offs</td><td class="c on">●</td><td class="c on">●</td><td class="c on">●</td><td class="hl">Criteria → score → name the downside · SCALE for AI</td><td>4</td></tr>
+<tr><td>Strategy</td><td class="c on">●</td><td class="c on">●</td><td class="c off">○</td><td class="hl">6 steps · principles that rule options out</td><td>5</td></tr>
+<tr><td>Estimation</td><td class="c mid">◐</td><td class="c off">○</td><td class="c mid">◐</td><td class="hl">Decompose → assume → sanity-check</td><td>6</td></tr>
+<tr><td>Behavioral / culture</td><td class="c on">●</td><td class="c on">●</td><td class="c on">●</td><td class="hl">STAR-L / SPSIL + company values</td><td>7</td></tr>
+<tr><td>Build an AI product · evals · AI technical</td><td class="c mid">◐</td><td class="c on">●</td><td class="c mid">◐</td><td class="hl">BUS / vibe-coding · evals · tiered metrics · ship gates · agents</td><td>8–19</td></tr>
+<tr><td>System design · program sense</td><td class="c off">○</td><td class="c mid">◐</td><td class="c on">●</td><td class="hl">4-step design · dependency playbooks</td><td>20–21</td></tr>
+</table>
+<div class="cap">Process: IGotAnOffer. TPM loop and screen lengths: Aced, Amazon. Track weights are my read across all sources, not one site's claim.</div>
+</section>
+
+<div class="sec"><h3>PM core</h3><span>every PM loop</span></div>
+
+<section class="card full">
+<h2>1. Universal answer loop (any question)</h2>
+<div class="lede">Interviewers score how you scope an ambiguous prompt and the judgment behind your trade-offs, not the framework name.</div>
+<div class="row">
+<div class="b">Listen</div><div class="ar">→</div>
+<div class="b t">Clarify<small>goal · user · constraints</small></div><div class="ar">→</div>
+<div class="b">Pause<small>structure 1–2 min</small></div><div class="ar">→</div>
+<div class="b t">Think aloud<small>announce sections</small></div><div class="ar">→</div>
+<div class="b">Check in</div><div class="ar">→</div>
+<div class="b p">Commit<small>recommend + defend</small></div>
+</div>
+<div class="lbl">What strong answers do</div>
+<ul style="columns:2;column-gap:30px">
+<li>Justify every choice and name what you gave up.</li>
+<li>Tie back to the company's mission without being asked.</li>
+<li>Commit, then name the signal that would change your mind. Never close on "it depends".</li>
+<li>Don't get stuck in a framework: adapt when the follow-ups pull you elsewhere.</li>
+</ul>
+<div class="lbl">RADAR: a compact skeleton when you feel yourself rambling</div>
+<div class="row">
+<div class="b">Reframe<small>state the real problem</small></div><div class="ar">→</div>
+<div class="b t">Anchor<small>users + business value</small></div><div class="ar">→</div>
+<div class="b">Decompose<small>funnel · workflow · problem space</small></div><div class="ar">→</div>
+<div class="b p">Answer with strategy<small>one clear direction</small></div><div class="ar">→</div>
+<div class="b t">Risks + results<small>trade-offs · edge cases · metrics</small></div>
+</div>
+<div class="cap">Sources: Aced study plan; IGotAnOffer tips 4.1–4.11; Aakash Gupta; Ann Venkataraman, "How to Answer Product Interview Questions Without Rambling" (Medium; RADAR steps via a secondhand summary).</div>
+</section>
+
+<section class="card">
+<h2>2. Product sense / design</h2>
+<div class="lede">"Excellence in one area can't compensate for weakness in another." Be solid on all five dimensions.</div>
+<div class="row">
+<div class="b">Communication<small>assumptions · plan</small></div><div class="ar">→</div>
+<div class="b p">Motivation<small>why, for whom</small></div><div class="ar">→</div>
+<div class="b t">Segments<small>ecosystem → ~3 → persona</small></div><div class="ar">→</div>
+<div class="b t">Problems<small>severity × frequency</small></div><div class="ar">→</div>
+<div class="b t">Solutions<small>impact vs effort → v1</small></div>
+</div>
+<div class="tm"><div>3–5 min</div><i></i><div>3–5 min</div><i></i><div>8–10 min</div><i></i><div>8–10 min</div><i></i><div>8–10 min</div></div>
+<div class="lbl">Shorter skeletons</div>
+<div class="row">
+<div class="b t">BUS<small>Business objective → User problems → Solutions · improvement questions</small></div><div class="ar"></div>
+<div class="b t">CIRCLES<small>Comprehend · Identify · Report · Cut · List · Evaluate · Summarize · design questions</small></div>
+</div>
+<div class="sub">Three flavors of prompt: design ("a pen for an astronaut"), improvement, strategy. Mistakes: demographic or overlapping segments, skipping the ecosystem, solution-jumping.</div>
+<div class="cap">Sources: Ben Erez (Lenny's); IGotAnOffer (BUS); Product School.</div>
+</section>
+
+<section class="card">
+<h2>3. Analytical thinking / metrics</h2>
+<div class="lede">Two kinds of question: define success, or explain why a number moved. Scope the product's lifecycle stage first.</div>
+<div class="lbl" style="margin-top:0">Metric definition</div>
+<div class="row">
+<div class="b">Goal + stage</div><div class="ar">→</div>
+<div class="b t">Funnel<small>Acquisition · Activation · Retention · Monetization</small></div><div class="ar">→</div>
+<div class="b p">North Star<small>one metric of user value</small></div><div class="ar">→</div>
+<div class="b">Guardrails<small>what must not break</small></div>
+</div>
+<div class="lbl">Metric change ("Feed engagement −2%")</div>
+<div class="row">
+<div class="b">Clarify<small>which metric, how much, since when</small></div><div class="ar">→</div>
+<div class="b t">Is it real?<small>tracking · definition · seasonality</small></div><div class="ar">→</div>
+<div class="b t">Hypothesis tree<small>internal vs external · segment · funnel step</small></div><div class="ar">→</div>
+<div class="b p">Tie to business risk</div>
+</div>
+<div class="sub">Classic follow-up: metric A up, metric B down. Do you ship? Decide using the north star and guardrails you set. Tip ("metrics radar"): draw the north star in the center and the proxy metrics around it, then test which ones actually drive it.</div>
+<div class="cap">Sources: IGotAnOffer 3.3; Aakash Gupta (AARM); Aced; Bernard de Luna, Metrics Radar (Medium).</div>
+</section>
+
+<section class="card">
+<h2>4. Prioritization & trade-offs</h2>
+<div class="lede">Usually a follow-up inside strategy or analytics rounds. Show the downside of your pick and why the upside outweighs it.</div>
+<div class="row">
+<div class="b">Context + goal<small>what are we optimizing?</small></div><div class="ar">→</div>
+<div class="b t">Criteria<small>agree before scoring</small></div><div class="ar">→</div>
+<div class="b t">Score options<small>RICE · impact/effort</small></div><div class="ar">→</div>
+<div class="b">Constraints<small>deps · people · time</small></div><div class="ar">→</div>
+<div class="b p">Pick + downside<small>what we don't do, and why OK</small></div>
+</div>
+<div class="lbl">Scoring toolbox</div>
+<div class="row">
+<div class="b">RICE</div><div class="ar"></div><div class="b">Impact × Effort</div><div class="ar"></div><div class="b">MoSCoW</div><div class="ar"></div><div class="b">Kano</div><div class="ar"></div><div class="b">Cost of delay</div>
+</div>
+<div class="sub">Typical prompts: "Prioritize WhatsApp features", "Sales vs Engineering needs", "prioritize a backlog with limited resources". Avoid: scoring without agreed criteria, ignoring constraints.</div>
+<div class="lbl">AI features: SCALE</div>
+<div class="row">
+<div class="b">Strategic alignment<small>moves a key metric?</small></div><div class="ar"></div>
+<div class="b p">Customer Value Achieved<small>outcome, not usage</small></div><div class="ar"></div>
+<div class="b t">AI confidence<small>reliable? cost of wrong?</small></div><div class="ar"></div>
+<div class="b t">Launch-to-scale<small>data · cost · rollback</small></div><div class="ar"></div>
+<div class="b">Experience fit<small>end-to-end journey</small></div>
+</div>
+<div class="row">
+<div class="b d">Score 8 criteria 1–5<small>+ eval readiness · cost/margin · risk/trust</small></div><div class="ar">→</div>
+<div class="b p">35–40 scale</div><div class="ar"></div>
+<div class="b t">28–34 experiment</div><div class="ar"></div>
+<div class="b">20–27 prototype</div><div class="ar"></div>
+<div class="b">&lt;20 park</div>
+</div>
+<div class="sub">AI traps: prioritizing demos over durable value · measuring usage instead of outcomes · underestimating token, latency and review costs · ignoring what happens when it's wrong.</div>
+<div class="cap">Sources: IGotAnOffer 3.6; Product School prioritization guide; Product School, AI Product Prioritization (SCALE, Oct 2026).</div>
+</section>
+
+<section class="card">
+<h2>5. Product strategy</h2>
+<div class="lede">Anchor on where the money actually goes, set principles that eliminate options, and close with a real position.</div>
+<div class="row">
+<div class="b">Clarify<small>horizon · metric · constraints</small></div><div class="ar">→</div>
+<div class="b t">Business goals<small>revealed preference, not mission</small></div><div class="ar">→</div>
+<div class="b">Landscape<small>trigger · rivals · why now</small></div><div class="ar">→</div>
+<div class="b t">Principles<small>each must rule options out</small></div><div class="ar">→</div>
+<div class="b">Options<small>brainstorm 60–90 s, ≤3 survive</small></div><div class="ar">→</div>
+<div class="b p">Argue + close<small>counter-argument · what changes my mind</small></div>
+</div>
+<div class="lbl">Threat lens</div>
+<div class="row">
+<div class="b t">Distribution threat<small>incumbent bundles it</small></div><div class="x">vs</div>
+<div class="b t">Architecture threat<small>AI-native startup rebuilds it</small></div>
+</div>
+<div class="sub">Scored on 5 equal parts: business-model fluency, market awareness, ruling options out, a defensible close, a genuine point of view.</div>
+<div class="cap">Sources: Aced product strategy guide; IGotAnOffer 3.4.</div>
+</section>
+
+<section class="card">
+<h2>6. Estimation</h2>
+<div class="lede">Standalone rounds are rarer now, but it still shows up as a follow-up to metrics and strategy questions.</div>
+<div class="row">
+<div class="b">Clarify scope</div><div class="ar">→</div>
+<div class="b t">Decompose<small>say the formula first</small></div><div class="ar">→</div>
+<div class="b">One assumption per number</div><div class="ar">→</div>
+<div class="b p">Compute + cross-check<small>2nd method</small></div><div class="ar">→</div>
+<div class="b">Most sensitive input</div>
+</div>
+<div class="sub">Examples: time spent at stop lights per year · planes taking off per hour · lights on in San Francisco at 8pm. Brush up on mental math.</div>
+<div class="cap">Sources: IGotAnOffer 3.5 (still prep it); Aced ("mostly dropped out" as a standalone round). Steps: common method across sources.</div>
+</section>
+
+<section class="card">
+<h2>7. Behavioral & culture fit</h2>
+<div class="lede">Plain STAR "reads as rehearsed" at Meta, Netflix and OpenAI. Lead with outcomes, use "I", end on the lesson.</div>
+<div class="row">
+<div class="b">Situation</div><div class="ar">→</div>
+<div class="b">Task / Problem</div><div class="ar">→</div>
+<div class="b t">Action<small>"I", not "we"</small></div><div class="ar">→</div>
+<div class="b">Result / Impact<small>a number</small></div><div class="ar">→</div>
+<div class="b p">Learning</div>
+</div>
+<div class="lbl">Follow-ups to prepare</div>
+<div class="row">
+<div class="b d">Exact metric?</div><div class="ar"></div><div class="b d">How did you know you were right?</div><div class="ar"></div><div class="b d">What would you change?</div>
+</div>
+<div class="sub">Bank of 5–10 stories, 1–2 min first pass. Map them to the company's values: Amazon Leadership Principles (2 per interviewer), Googleyness, Netflix Culture Memo. Senior roles need scope and influence, not execution-level stories.</div>
+<div class="cap">Sources: Aakash Gupta (STAR-L); IGotAnOffer (SPSIL, culture fit); Aced TPM guide.</div>
+</section>
+
+<div class="sec"><h3>AI PM</h3><span>also asked in most PM loops in 2026</span></div>
+
+<section class="card full">
+<h2>8. AI product sense: two formats</h2>
+<div class="lede">"It's less about designing features and more about designing guardrails inside which models work." Many companies don't label the round as AI, which catches candidates off guard.</div>
+<div class="lbl" style="margin-top:0">Format A · classic case with an AI component (BUS, 45–60 min)</div>
+<div class="row">
+<div class="b">Clarify<small>goals · agree simplifications</small></div><div class="ar">→</div>
+<div class="b t">Outline goals<small>user goal vs business goal → mission</small></div><div class="ar">→</div>
+<div class="b">Prioritize actions<small>list many, stay high-level</small></div><div class="ar">→</div>
+<div class="b p">Metrics + guardrails<small>2–3 per action + Responsible-AI countermetrics</small></div><div class="ar">→</div>
+<div class="b t">Evaluate<small>tie to goal · downsides · balance</small></div>
+</div>
+<div class="lbl">Format B · case + vibe coding (Meta, OpenAI, Figma, Microsoft, Google India)</div>
+<div class="row">
+<div class="b">Narrow scope<small>segments → pains → your own solution</small></div><div class="ar">→</div>
+<div class="b t">Build PRD<small>prompt it, then critique aloud 2–3 min</small></div><div class="ar">→</div>
+<div class="b">Generate MVP<small>AI self-critique · keep data-backed points</small></div><div class="ar">→</div>
+<div class="b p">QA + debug<small>find UX and logic bugs live</small></div><div class="ar">→</div>
+<div class="b t">Metrics, risks, guardrails</div>
+</div>
+<div class="sub"><b>What Meta scores in format B:</b> the "Human Delta" (what you add beyond the AI's output) · using AI for commodity thinking so 90% of time goes to trade-offs · turning goals into clear instructions · catching feasibility, privacy and policy risks the tool misses. Don't let the LLM write your solution. Stress-test output that "looks perfect".<br><b>Prototyping habits:</b> prompt like a creative brief (purpose · main user action · interface · tone) · change one thing per prompt · duplicate before big edits · mock data you don't need · log friction before polishing visuals.</div>
+<div class="cap">Source: IGotAnOffer, How to Crack AI Product Sense Interviews (format B adapted from PMCurve's Deepak Singh). Aced's variant: interrogate the tech → why this company → segment → root problem → 3 solutions → scoped MVP. Prototyping: Product School, AI Prototyping.</div>
+</section>
+
+<section class="card">
+<h2>9. How to build an AI product</h2>
+<div class="lede">"How would you build X with an LLM?" Find the capability and the user, ship thin, then close the loop with data.</div>
+<div class="lbl" style="margin-top:0">First: should this use AI at all? (more "yes" = stronger case: repetitive · info-heavy · time-consuming · supports a human decision · frequent)</div>
+<div class="row">
+<div class="b">Real user problem</div><div class="ar">→</div>
+<div class="b p">Beat the simple option?<small>a heuristic may get 90–95%</small></div><div class="ar">→</div>
+<div class="b">Audit data + resources</div><div class="ar">→</div>
+<div class="b t">Prototype fast</div><div class="ar">→</div>
+<div class="b">Failure modes · UX · risk</div>
+</div>
+<div class="lbl">Then: productize it</div>
+<div class="row">
+<div class="b">Core capability</div><div class="ar">→</div>
+<div class="b t">Problem + user<small>high value, error-tolerant?</small></div><div class="ar">→</div>
+<div class="b">Thin-wrapper MVP</div><div class="ar">→</div>
+<div class="b t">Feedback loop</div><div class="ar">→</div>
+<div class="b p">Last mile<small>human in the loop</small></div>
+</div>
+<div class="lbl">Lifecycle to walk through (7 steps)</div>
+<div class="row">
+<div class="b p">Concept + design<small>user problem · define "good"</small></div><div class="ar">→</div>
+<div class="b">Data planning<small>sources · infra · scale</small></div><div class="ar">→</div>
+<div class="b">Select model<small>with business owners</small></div><div class="ar">→</div>
+<div class="b t">Risk canvas</div><div class="ar">→</div>
+<div class="b">Build · test · iterate</div><div class="ar">→</div>
+<div class="b t">Deploy + monitor<small>drift · retrain</small></div><div class="ar">→</div>
+<div class="b">Keep learning</div>
+</div>
+<div class="sub"><b>Risk canvas:</b> data (privacy, quality) · technical (accuracy, scale) · ethical/legal (bias, compliance) · operational (integration, upkeep) · financial (adoption, competition) · market/user (mission fit). Rule of thumb: triple the time you budget for this step and pull in legal early.</div>
+<div class="sub">Always cover: trust (citations, audit log, undo), regulation (GDPR, HIPAA, EU AI Act), cost and latency per request, and what happens on low confidence.</div>
+<div class="cap">Sources: Aakash Gupta ("Productize an LLM"); Aced AI PM 101; Product School, AI PM guide; Productboard × Yuying Chen-Wynn, How to Implement Product Frameworks: AI (PDF); Ann Venkataraman (AI Decision Matrix).</div>
+</section>
+
+<section class="card">
+<h2>10. Designing evals (the 2026 screen)</h2>
+<div class="lede">Candidates who freeze on eval design tend to be rejected however good their product sense is. Start from real failures, not generic scores.</div>
+<div class="row">
+<div class="b p">Error analysis<small>read + label real traces</small></div><div class="ar">→</div>
+<div class="b">Name failure modes</div><div class="ar">→</div>
+<div class="b t">Write the simplest eval</div><div class="ar">→</div>
+<div class="b">Check vs human labels</div><div class="ar">→</div>
+<div class="b t">Dev set → test set</div><div class="ar">→</div>
+<div class="b">Ship only if evals improve</div>
+</div>
+<div class="lbl">Eval types, cheapest first</div>
+<div class="row">
+<div class="b">Code assertions<small>JSON valid · keyword</small></div><div class="ar"></div>
+<div class="b">Dataset + expected output</div><div class="ar"></div>
+<div class="b t">LLM-as-judge<small>set its role + context</small></div><div class="ar"></div>
+<div class="b t">Online evals<small>live traffic catches drift</small></div>
+</div>
+<div class="sub">Typical prompt: "Design the eval system for an AI résumé screener / support bot." Grade layer by layer: retrieval, generation, tone, compliance.</div>
+<div class="lbl">Three metric layers · four times to run</div>
+<div class="row">
+<div class="b t">Model<small>precision · recall · F1</small></div><div class="ar"></div>
+<div class="b t">Product<small>usage · time saved</small></div><div class="ar"></div>
+<div class="b p">Business<small>cost · revenue · risk</small></div>
+</div>
+<div class="row">
+<div class="b">During dev</div><div class="ar">→</div><div class="b">Before release</div><div class="ar">→</div><div class="b">After release<small>continuous</small></div><div class="ar">→</div><div class="b">Quarterly audit</div>
+</div>
+<div class="cap">Sources: Teresa Torres, Product Talk; Productboard (Aman Khan, Ian Cairns); Aced evals lessons; Product School, AI Evals for PMs.</div>
+</section>
+
+<section class="card">
+<h2>11. AI product metrics</h2>
+<div class="lede">Outputs are probabilistic, so measure quality and safety, not just usage. Answer in tiers.</div>
+<div class="row">
+<div class="b p">Safety<small>harmful / policy outputs · low confidence → human</small></div><div class="ar">→</div>
+<div class="b t">Quality<small>accept · edit · discard rate · hallucination rate</small></div><div class="ar">→</div>
+<div class="b">Product<small>activation · repeat use · retention</small></div><div class="ar">→</div>
+<div class="b">Business<small>the outcome it was built for</small></div>
+</div>
+<div class="row">
+<div class="b t">System guardrails<small>latency · cost per query (usage isn't free)</small></div><div class="ar"></div>
+<div class="b t">Hallucination launch bar<small>its own metric, a rate you won't ship above</small></div>
+</div>
+<div class="lbl">Measure it two ways</div>
+<div class="row">
+<div class="b">Offline<small>golden dataset · named labelers · go/no-go per model update</small></div><div class="x">+</div>
+<div class="b">Online<small>A/B · behavioral signals · sampled human review</small></div>
+</div>
+<div class="sub">Define "accuracy" concretely: accuracy of what, against which ground truth, judged by whom. Set success criteria before launch. Roll out via shadow mode, then a canary (e.g. A/B on 5% of traffic).</div>
+<div class="lbl">Rules of thumb to quote (B2C example)</div>
+<div class="row">
+<div class="b">Latency<small>&lt;1 s · judge on p95/p99</small></div><div class="ar"></div>
+<div class="b">Accuracy &gt;90%<small>hallucination &lt;5%</small></div><div class="ar"></div>
+<div class="b">Fairness<small>≤1.2× gap between groups</small></div><div class="ar"></div>
+<div class="b">Drift<small>PSI &gt;0.2 → retrain</small></div><div class="ar"></div>
+<div class="b">Raters<small>agreement &gt;80%</small></div>
+</div>
+<div class="sub">B2B: at least one valid citation in 90% of answers. Tier your evals: smoke test → core suite in CI → ~500-sample human eval before big releases.</div>
+<div class="cap">Sources: IGotAnOffer AI product sense guide, section 4 (Gal, ex-Google senior PM); Product School, AI evals for PMs and AI evaluation metrics.</div>
+</section>
+
+<section class="card">
+<h2>12. AI technical fluency</h2>
+<div class="lede">Pick the cheapest technique that works, know where failures come from, and speak the real vocabulary.</div>
+<div class="row">
+<div class="b">Prompting<small>start here</small></div><div class="ar">→</div>
+<div class="b t">RAG<small>knowledge is missing</small></div><div class="ar">→</div>
+<div class="b p">Fine-tune<small>only when needed</small></div>
+</div>
+<div class="lbl">"The model is confidently wrong"</div>
+<div class="row">
+<div class="b">Training-time cause<small>data gaps · stale knowledge</small></div><div class="x">vs</div>
+<div class="b">Inference-time cause<small>prompt · retrieval · sampling</small></div>
+</div>
+<div class="row">
+<div class="b t">RAG + citations</div><div class="ar"></div>
+<div class="b t">Confidence threshold → human</div><div class="ar"></div>
+<div class="b p">Eval suite</div>
+</div>
+<div class="sub"><b>Question bank:</b> how do you pick a model? · how do you evaluate a prompt? · RAG · RLHF · DPO · NN vs LLM · rules vs NN vs LLM · "prove AI beats a non-AI solution" · "the model underperforms: triage it". Mistake: "we'd tune the UX" when the answer is temperature.</div>
+<div class="cap">Sources: Aced AI PM guide; IGotAnOffer AI PM interview questions, section 1.4.</div>
+</section>
+
+<section class="card full">
+<h2>13. AI incident: biased or harmful output</h2>
+<div class="lede">Contain before you diagnose. Show you can run an incident, not just debug a model.</div>
+<div class="row">
+<div class="b">Acknowledge + investigate</div><div class="ar">→</div>
+<div class="b p">Contain<small>roll back · gate · disable</small></div><div class="ar">→</div>
+<div class="b t">Root cause<small>data · model · prompt</small></div><div class="ar">→</div>
+<div class="b">Communicate<small>users · execs · legal</small></div><div class="ar">→</div>
+<div class="b t">Long-term fix<small>evals · monitoring</small></div>
+</div>
+<div class="lbl">Severity sets the clock</div>
+<div class="row">
+<div class="b p">SEV1 · immediate<small>harmful content · major outage</small></div><div class="ar"></div>
+<div class="b t">SEV2 · &lt;1 hour<small>quality degradation for a subset</small></div><div class="ar"></div>
+<div class="b">SEV3 · &lt;4 hours<small>contained edge-case failures</small></div><div class="ar"></div>
+<div class="b">SEV4 · next day<small>cosmetic · minor dip</small></div>
+</div>
+<div class="sub">Full playbook: Detect → Triage → Contain → Resolve → Communicate → Post-mortem (incl. "why wasn't it caught?"). AI-specific incident types: quality degradation · hallucination spike · safety incident · cost spike. Name an incident commander. Safety-focused labs probe safety inside normal product reasoning.</div>
+<div class="cap">Sources: Aakash Gupta (model-bias scenario); AI PM Toolkit, AI incident response playbook.</div>
+</section>
+
+<section class="card full">
+<h2>14. Ship / no-ship for an AI feature</h2>
+<div class="lede">"Would you launch this?" Set the bar from what a wrong answer costs, run every gate as a veto, and ship to a rung rather than to a yes.</div>
+<div class="row">
+<div class="b p">Set the bar first<small>threshold · test set · rule, agreed in writing</small></div><div class="ar">→</div>
+<div class="b t">Tier by failure cost<small>visible? undoable? who absorbs it?</small></div><div class="ar">→</div>
+<div class="b">Read past the average<small>worst segment · noise · eval vs prod gap</small></div><div class="ar">→</div>
+<div class="b t">Run gates 0–4<small>each one is a veto</small></div><div class="ar">→</div>
+<div class="b">Ship to a rung</div><div class="ar">→</div>
+<div class="b t">Monitor<small>pre-agreed rollback triggers</small></div>
+</div>
+<div class="lbl">Failure-cost tiers set the bar</div>
+<div class="row">
+<div class="b">T1 Suggestive<small>autocomplete, drafts · 60–75% useful · no human</small></div><div class="ar"></div>
+<div class="b">T2 Assistive<small>user reviews first · 80–90% · review by default</small></div><div class="ar"></div>
+<div class="b t">T3 Autonomous<small>reversible, internal · 90–95%+ · sampled audit</small></div><div class="ar"></div>
+<div class="b p">T4 Consequential<small>money, medical, legal · bounded-failure case · human mandatory</small></div>
+</div>
+<div class="lbl">Gates (all must pass)</div>
+<div class="row">
+<div class="b d">G0 Eval trustworthy?<small>fails = no decision yet, fix the eval</small></div><div class="ar"></div>
+<div class="b">G1 Quality<small>mean AND every floor</small></div><div class="ar"></div>
+<div class="b">G2 Safety<small>a floor, never an average</small></div><div class="ar"></div>
+<div class="b">G3 Cost + latency<small>at launch volume · p99, not p50</small></div><div class="ar"></div>
+<div class="b p">G4 Counterfactual<small>beats today's workflow, or a simple rule?</small></div>
+</div>
+<div class="lbl">Exposure rungs</div>
+<div class="row">
+<div class="b">0 Internal</div><div class="ar">→</div><div class="b">1 Design partners</div><div class="ar">→</div><div class="b">2 Limited beta<small>flag + fallback</small></div><div class="ar">→</div><div class="b">3 Staged rollout</div><div class="ar">→</div><div class="b">4 GA</div>
+</div>
+<div class="sub"><b>The lever most teams miss: make being wrong cheaper before making the model righter.</b> Show the source, draft instead of send, add undo, abstain below a confidence threshold, or narrow the scope. Each drops the feature a tier. Small test sets are noisy: on 100 cases, ±6 points.</div>
+<div class="cap">Source: AI PM Toolkit (erikholmberg/ai-pm-toolkit), Ship / No-Ship Decision Framework for AI Features.</div>
+</section>
+
+<section class="card">
+<h2>15. Build vs buy · which AI pattern</h2>
+<div class="lede">Only build what differentiates. Pick the simplest pattern that fits the task.</div>
+<div class="row">
+<div class="b p">Core differentiator<small>build</small></div><div class="ar"></div>
+<div class="b t">Key enabler<small>buy / API + customize</small></div><div class="ar"></div>
+<div class="b">Commodity<small>buy</small></div><div class="ar"></div>
+<div class="b t">Experimental<small>API first, build later</small></div>
+</div>
+<div class="sub">Score build vs buy on strategy (differentiation, control, data sensitivity), operations (talent, maintenance, 3-year cost) and tech (quality, customization). <b>Or wait</b> when there's no clear customer value, no way to eval it, or no path to scale. Common plays: "API now, build later" · multi-model routing. Traps: "we can build it better", "the vendor will always be there".</div>
+<div class="lbl">Task → pattern</div>
+<table>
+<tr><td>Simple Q&amp;A</td><td>Basic prompting</td><td>Needs external data</td><td>RAG or tool use</td></tr>
+<tr><td>Complex reasoning</td><td>Chain of thought</td><td>Takes actions</td><td>Tool use</td></tr>
+<tr><td>Multi-step task</td><td>ReAct or planning</td><td>Very complex project</td><td>Multi-agent</td></tr>
+</table>
+<div class="cap">Sources: AI PM Toolkit, build-vs-buy decision and agent design patterns; Product School, AI Product Prioritization FAQ (build / partner / wait).</div>
+</section>
+
+<section class="card">
+<h2>16. Evaluating agents · explaining AI to execs</h2>
+<div class="lede">An agent can reach the right answer the wrong way, so grade the path as well as the result.</div>
+<div class="row">
+<div class="b p">Task completion</div><div class="ar"></div><div class="b">Output quality</div><div class="ar"></div><div class="b">Efficiency<small>steps · tokens · time</small></div>
+</div>
+<div class="row">
+<div class="b t">Tool-use quality<small>right tool, right args</small></div><div class="ar"></div><div class="b t">Robustness<small>odd inputs · failures</small></div><div class="ar"></div><div class="b t">Safety + alignment</div>
+</div>
+<div class="lbl">Explaining AI to an exec (BLUF)</div>
+<div class="row">
+<div class="b">Hook<small>10 s</small></div><div class="ar">→</div>
+<div class="b t">Plain explanation<small>30 s</small></div><div class="ar">→</div>
+<div class="b p">Business impact<small>1 min</small></div><div class="ar">→</div>
+<div class="b">The ask</div><div class="ar">→</div>
+<div class="b d">Tough questions</div>
+</div>
+<div class="sub">Rehearse: "Is this hype?" · "What if it makes a mistake?" · "How do we know it's not biased?" · "What's the ROI?" · "Why does AI take longer and cost more than expected?"</div>
+<div class="cap">Source: AI PM Toolkit, agent evaluation framework and explaining AI to executives.</div>
+</section>
+
+<section class="card">
+<h2>17. AI product strategy · operating model</h2>
+<div class="lede">"What's our AI strategy?" Start from data and customer value, run a few value loops like a portfolio, and kill what doesn't pay.</div>
+<div class="row">
+<div class="b">Vision + OKRs</div><div class="ar">→</div>
+<div class="b t">Data readiness</div><div class="ar">→</div>
+<div class="b">Where AI helps<small>enhance vs new product</small></div><div class="ar">→</div>
+<div class="b">Customer need</div><div class="ar">→</div>
+<div class="b p">Prioritize<small>impact × feasibility</small></div>
+</div>
+<div class="row">
+<div class="b">Cross-functional team</div><div class="ar">→</div>
+<div class="b t">Roadmap<small>ideate → prototype → pilot → scale</small></div><div class="ar">→</div>
+<div class="b">Prototype + A/B</div><div class="ar">→</div>
+<div class="b">Ethics · legal</div><div class="ar">→</div>
+<div class="b t">Metrics + monitor</div>
+</div>
+<div class="lbl">Three parts of a strong AI strategy</div>
+<div class="row">
+<div class="b">Right problem<small>fits the mission · old unsolved or new AI-caused</small></div><div class="ar">→</div>
+<div class="b t">Right AI solution<small>10× better than alternatives</small></div><div class="ar">→</div>
+<div class="b p">Differentiation<small>exclusive data · domain depth · IP · distribution</small></div>
+</div>
+<div class="lbl">Operating model (how the company ships AI repeatedly)</div>
+<div class="row">
+<div class="b p">2–3 value loops<small>owner · metric · kill switch</small></div><div class="ar">→</div>
+<div class="b t">Shared platform</div><div class="ar">→</div>
+<div class="b">Hub-and-spoke team<small>central standards, domain owners</small></div><div class="ar">→</div>
+<div class="b t">Operationalize trust<small>evals · monitoring · review</small></div><div class="ar">→</div>
+<div class="b">Agentic workflows<small>still governable</small></div>
+</div>
+<div class="sub">Traps: prototype purgatory · "who owns this?" · metrics that don't mean anything · governance as a speed bump · trust debt · tool sprawl. AI roadmap tools should assist the decision, not make it.</div>
+<div class="cap">Sources: Product School, AI Product Strategy (10 steps), AI Operating Model, AI Product Roadmap; Productboard × Yuying Chen-Wynn (3 components).</div>
+</section>
+
+<section class="card">
+<h2>18. Agents · RAG · human in the loop</h2>
+<div class="lede">"Build an agent for X." Scope the job tightly, ground it in sources, keep the allowed actions short, and decide where humans step in.</div>
+<div class="row">
+<div class="b">Opportunity<small>frequent · patterned · clear handoff</small></div><div class="ar">→</div>
+<div class="b p">Goal + scope<small>JTBD · boundaries · acceptance · failure behavior</small></div><div class="ar">→</div>
+<div class="b">Tools</div><div class="ar">→</div>
+<div class="b t">Knowledge<small>RAG / APIs · must cite</small></div><div class="ar">→</div>
+<div class="b">Logic loop<small>publish · review · ask</small></div><div class="ar">→</div>
+<div class="b t">Test<small>20–30 real cases</small></div>
+</div>
+<div class="sub">"We will build an agent to do X, using data from Y, producing Z, so that we can improve W." Agent failure modes: confident bluffing · looping · acting outside its permissions.</div>
+<div class="lbl">RAG in one breath</div>
+<div class="row">
+<div class="b">Ingest<small>chunk → embed → index</small></div><div class="ar">→</div>
+<div class="b t">Retrieve<small>match the query</small></div><div class="ar">→</div>
+<div class="b">Augment the prompt</div><div class="ar">→</div>
+<div class="b p">Generate + cite<small>eval: precision · recall · factuality</small></div>
+</div>
+<div class="lbl">Human in the loop</div>
+<div class="row">
+<div class="b">Where<small>training · evals · live inference</small></div><div class="ar"></div>
+<div class="b p">Route by risk<small>low confidence / high stakes → human</small></div><div class="ar"></div>
+<div class="b t">Feedback loop<small>AI suggests → human corrects → AI updates</small></div><div class="ar"></div>
+<div class="b">Watch<small>override rate · reviewer agreement</small></div>
+</div>
+<div class="sub">Traps: "HITL theater" (humans on paper only) · automation bias · silent quality drift.</div>
+<div class="cap">Sources: Product School, How to Create an AI Agent; RAG for Product Managers; Human-in-the-Loop AI.</div>
+</section>
+
+<section class="card full">
+<h2>19. Five AI frameworks worth naming in an answer</h2>
+<div class="lede">Start from "what workflow are we improving?", not "which LLM should we use?". The model is rarely the advantage; data, workflow, evals and UX are.</div>
+<div class="lbl" style="margin-top:0">1 · AI product stack (it's a system, not a model)</div>
+<div class="row">
+<div class="b t">User experience</div><div class="ar"></div><div class="b p">Context + data</div><div class="ar"></div><div class="b">Orchestration</div><div class="ar"></div><div class="b">LLMs</div><div class="ar"></div><div class="b">Info processing</div><div class="ar"></div><div class="b t">Output + business outcome</div>
+</div>
+<div class="lbl">2 · TRUST: five checks before an AI feature ships</div>
+<div class="row">
+<div class="b">Task fit<small>is AI the right tool?</small></div><div class="ar"></div>
+<div class="b">Reliability<small>how accurate must it be?</small></div><div class="ar"></div>
+<div class="b p">User control<small>edit · reject · retry · escalate</small></div><div class="ar"></div>
+<div class="b">Safety<small>what could go wrong?</small></div><div class="ar"></div>
+<div class="b t">Transparency<small>where did the answer come from?</small></div>
+</div>
+<div class="cols" style="margin-top:4px">
+<div>
+<div class="lbl">3 · AI flywheel (learn from users, not bigger models)</div>
+<div class="row">
+<div class="b">Users</div><div class="ar">→</div><div class="b">Interactions</div><div class="ar">→</div><div class="b t">Feedback</div><div class="ar">→</div><div class="b p">Evaluation</div><div class="ar">→</div><div class="b t">Better workflows</div><div class="ar">→</div><div class="b">More users</div>
+</div>
+<div class="sub">Example: an internal copilot goes from 70% to 90%+ answered on the same model by fixing failed searches, docs and retrieval.</div>
+</div>
+<div>
+<div class="lbl">4 · Transformation pyramid (build from the bottom)</div>
+<div class="row">
+<div class="b p">Data</div><div class="ar">→</div><div class="b t">Governance</div><div class="ar">→</div><div class="b">Workflows</div><div class="ar">→</div><div class="b">Business value</div>
+</div>
+<div class="sub">5 · AI decision matrix (repetitive · info-heavy · time-consuming · supports a decision · frequent) is on card 9.</div>
+</div>
+</div>
+<div class="cap">Source: Ann Venkataraman, "Five AI Product Management Frameworks Every PM Should Know" (Medium, Great New Reads).</div>
+</section>
+
+<div class="sec"><h3>TPM</h3><span>system design + program sense + behavioral</span></div>
+
+<section class="card">
+<h2>20. TPM system design</h2>
+<div class="lede">"You're not expected to have deep expertise in every component, but to show you can work with engineers to build a system."</div>
+<div class="row">
+<div class="b">Clarify<small>users · functional + non-functional: scale, latency, reliability, consistency</small></div><div class="ar">→</div>
+<div class="b t">High-level architecture<small>1–2 sizing metrics (RPS, peak users) · services · queues · storage</small></div><div class="ar">→</div>
+<div class="b">Drill down<small>bottlenecks · duplicates · failed deps · conflicts · 1 deep component</small></div><div class="ar">→</div>
+<div class="b p">Bring it together<small>meets reqs? trade-offs · owners · phased rollout · monitoring</small></div>
+</div>
+<div class="lbl">The 4 skills scored</div>
+<div class="row">
+<div class="b t">Technical know-how</div><div class="ar"></div><div class="b p">Program delivery<small>teams · dependencies · order</small></div><div class="ar"></div><div class="b t">Structured thinking</div><div class="ar"></div><div class="b t">Communication</div>
+</div>
+<div class="sub">Concepts to know at a high level: protocols and proxies · databases · latency/throughput/availability · load balancing · leader election · caching · sharding · polling/SSE/WebSockets · queues and pub-sub. Alt format: walk through a system you delivered. Amazon also grades practicality, accuracy, efficiency, reliability, scalability.</div>
+<div class="cap">Source: IGotAnOffer, System Design Questions for TPMs (4 steps); Amazon TPM interview prep; Aced and Educative variants.</div>
+</section>
+
+<section class="card">
+<h2>21. TPM program sense & execution</h2>
+<div class="lede">Can you ship across teams you don't manage? Show influence, dependency control and fast decisions.</div>
+<div class="lbl" style="margin-top:0">A critical dependency slips</div>
+<div class="row">
+<div class="b">Quantify impact</div><div class="ar">→</div>
+<div class="b t">Options<small>scope · time · budget</small></div><div class="ar">→</div>
+<div class="b p">Decide<small>30-min exec review</small></div><div class="ar">→</div>
+<div class="b">Mitigate + track</div>
+</div>
+<div class="lbl">Two teams disagree</div>
+<div class="row">
+<div class="b">Align on criteria</div><div class="ar">→</div>
+<div class="b t">Gather data</div><div class="ar">→</div>
+<div class="b p">Time-box a decision date</div><div class="ar">→</div>
+<div class="b">Document</div>
+</div>
+<div class="lbl">Rolling out a new process: 5 D's</div>
+<div class="row">
+<div class="b">Designate<small>champions</small></div><div class="ar">→</div>
+<div class="b">Determine<small>feedback loop</small></div><div class="ar">→</div>
+<div class="b p">Decide<small>success metrics</small></div><div class="ar">→</div>
+<div class="b">Develop<small>rewards</small></div><div class="ar">→</div>
+<div class="b t">Decrease<small>blocker risk</small></div>
+</div>
+<div class="sub">Pitch each group on "what's in it for me" (WIIFM). Rubric pillars: program execution · technical depth · stakeholder leadership · communication · culture. Leveling signals: scope, agency, influence, impact.</div>
+<div class="cap">Sources: Educative TPM guide; Aced TPM guides; Productboard × Yuying Chen-Wynn (5 D's change management).</div>
+</section>
+
+<section class="card full">
+<h2>22. What changed in 2026, and how to prep</h2>
+<div class="lede">Plan prep around the rounds companies run now, and practice out loud with someone who will interrupt you.</div>
+<div class="cols">
+<ul>
+<li><span class="tag">NEW</span>Live prototyping inside product sense (Meta). Function over polish.</li>
+<li><span class="tag">NEW</span>AI fluency screened in normal PM loops: evals, RAG vs fine-tuning, hallucination, human in the loop.</li>
+<li><span class="tag">NEW</span>AI roles may add a session with an ML engineer or applied scientist; vibe-coding rounds at Meta, OpenAI, Figma, Microsoft.</li>
+<li><span class="tag g">LESS</span>Standalone estimation; still appears as a follow-up.</li>
+</ul>
+<ul>
+<li>Deep-dive the product and company before the loop; center answers on its values.</li>
+<li>Learn one consistent method per question type, then practice with peers and experienced interviewers.</li>
+<li>Record yourself; every source says practicing silently doesn't transfer.</li>
+<li>Senior loops check whether you use AI to sharpen your thinking or to cover for it.</li>
+</ul>
+</div>
+<div class="cap">Sources: IGotAnOffer sections 2.5, 4–5; Aced; Aakash Gupta.</div>
+</section>
+
+</main>
+<footer>
+<b>Sources.</b> IGotAnOffer (saved pages): PM Interview Process, AI Product Sense, AI PM Interview Questions, TPM System Design ·
+Aced (formerly Exponent): PM study plan, AI PM interview questions, product strategy, AI PM 101, TPM guides ·
+Ben Erez, Lenny's Newsletter, product sense guide (Apr 2025) · Aakash Gupta, PM interview in the age of AI ·
+Product School: product sense, prioritization, AI product prioritization (+ FAQ), AI PM guide, AI strategy, AI roadmap, AI operating model, AI evals, AI eval metrics, AI agents, RAG, human-in-the-loop, AI prototyping, 75 PM interview questions · Educative: TPM interview guide · Amazon: TPM interview prep ·
+Teresa Torres, Product Talk: interview-coach evals · Productboard: AI evals for PMs · Northeastern Careers: AI PM questions (Jun 2026) · AI PM Toolkit: github.com/erikholmberg/ai-pm-toolkit · Productboard × Yuying Chen-Wynn, How to Implement Product Frameworks: AI (PDF) · Ann Venkataraman, Five AI PM Frameworks and RADAR (Medium) · Bernard de Luna, Metrics Radar (Medium)
+</footer>
+</body></html>
